@@ -1,9 +1,13 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { User } from "lucide-react";
+import { Play } from "lucide-react";
 
-export function HangingProfile() {
+interface HangingProfileProps {
+  videoSrc?: string;
+}
+
+export function HangingProfile({ videoSrc }: HangingProfileProps) {
   const boxRef = useRef<HTMLDivElement>(null);
   const ropeRef = useRef<SVGLineElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -163,7 +167,7 @@ export function HangingProfile() {
   };
 
   return (
-    <div ref={containerRef} className="relative w-[300px] h-[350px] flex justify-center -mt-4">
+    <div ref={containerRef} className="relative w-[300px] h-[380px] flex justify-center -mt-4">
       <svg className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-visible">
         <line
           ref={ropeRef}
@@ -183,24 +187,42 @@ export function HangingProfile() {
       <div
         ref={boxRef}
         onPointerDown={handlePointerDown}
-        className="absolute top-0 flex flex-col items-center justify-center p-4 w-[140px] rounded-2xl bg-background/40 backdrop-blur-md border border-foreground/10 cursor-grab shadow-2xl select-none group hover:bg-background/60 transition-colors duration-300"
+        className="absolute top-0 flex flex-col gap-2.5 p-2.5 w-[280px] rounded-2xl bg-background/60 backdrop-blur-md border border-foreground/10 cursor-grab shadow-2xl select-none group hover:bg-background/80 transition-colors duration-300"
         style={{
           left: "50%",
-          marginLeft: "-70px",
+          marginLeft: "-140px",
           transformOrigin: "center top",
           transform: "translate(0px, 180px)",
           touchAction: "none"
         }}
       >
-        <div className="w-20 h-20 rounded-full overflow-hidden border border-foreground/20 mb-3 bg-foreground/5 flex items-center justify-center pointer-events-none group-hover:border-foreground/40 transition-colors duration-300">
-          <User className="w-10 h-10 text-foreground/40 group-hover:text-foreground/70 transition-colors duration-300" />
+        <div className="w-full aspect-video rounded-xl overflow-hidden border border-foreground/15 bg-foreground/5 flex flex-col items-center justify-center gap-1.5 pointer-events-none group-hover:border-foreground/30 transition-colors duration-300">
+          {videoSrc ? (
+            <video
+              src={videoSrc}
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-full object-cover"
+            />
+          ) : (
+            <>
+              <div className="w-9 h-9 rounded-full border border-foreground/20 bg-background/80 flex items-center justify-center">
+                <Play className="w-4 h-4 text-foreground/60 ml-0.5" />
+              </div>
+              <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground">
+                16:9 Video
+              </span>
+            </>
+          )}
         </div>
-        <div className="flex flex-col items-center gap-1 pointer-events-none">
-          <span className="text-xs font-bold tracking-[0.2em] text-foreground/80">
-            KINTARO
+        <div className="flex items-center justify-between px-1 pointer-events-none">
+          <span className="text-[11px] font-bold tracking-[0.18em] text-foreground/85 uppercase">
+            NOBLE SINGH
           </span>
           <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
-            Developer
+            Software Engineer
           </span>
         </div>
 

@@ -1,113 +1,190 @@
 {
     "about": {
-        "intro": "I'm a *Full Stack Developer* focused on building **clean and sustainable systems**.",
-        "description": "I'm someone who loves **learning new things** and constantly tries to put what I learn into practice. I develop *web* and *desktop* applications. I enjoy working with simple, **practical**, and **sustainable** tools.",
-        "full": "Hi, I'm **Kintaro**; my real name is **Mustafa**. I have been actively involved in software development for the past few years, mostly self-taught through my own projects and experiments.\n\nI mainly work on web development, using technologies like *React*, *Next.js*, *Laravel*, *TailwindCSS*, *PostgreSQL*, and *MySQL*. Along with these, I develop desktop applications with *WinForms*, *C#*, and *Rust*, as well as various projects utilizing tools like *FFmpeg* and *yt-dlp*.\n\nWhenever I see a new technology or tool, I usually start experimenting with it; I love learning, which constantly draws me to different areas.\n\nI pay great attention to making my projects as **clean, understandable, and sustainable** as possible. I'm a bit **obsessive** about this; sometimes I make things harder for myself even when I know it's unnecessary.\n\nMy current goal is to specialize in **backend and system design** and make my projects more professional. In addition to this, I want to build my own systems, libraries, and simple, practical tools."
+        "intro": "I'm a *Software Engineer* building **intelligent systems and data-driven applications**.",
+        "description": "Computer Engineering graduate (CGPA 9.20, 3rd University Rank) focused on **AI/ML, full-stack RAG systems**, and **modular software engineering**. I build reliable systems that turn complex data into practical tools.",
+        "full": "Hi, I'm **Noble Singh**, a Computer Engineering graduate from **Guru Nanak Dev University (GNDU), Amritsar** (CGPA **9.20 / 10.00**, **Third Rank in University**).\n\nI build across **AI/ML, NLP, and Full-Stack Web Engineering**—from hybrid RAG workspaces (*SourceMind-RAG*) and deep-learning image captioning (*VisionScribe-AI*) to clinical ML predictors (*ClinNutri-AI*, *NeuroStage-ML*, *CardioPulse-Predict*), NLP resume analytics (*ResumeIQ-NLP*), and Java enterprise systems (*CampusCore-Java*). My core stack spans **Python**, **React**, **Node.js / Express**, **Java**, **C++**, **Scikit-learn**, **Pandas**, **MongoDB**, **MySQL**, **Qdrant**, and **Neo4j**.\n\nDuring my 40-credit Industrial Training at **Bharat Heavy Electricals Limited (BHEL), IVP Goindwal**, I earned an **O (Outstanding, 10.00 SGPA)** grade and formal commendation for developing an automated employee attendance system that reduced manual errors by over 90%.\n\nBeyond engineering, I am an active **public speaker and leader**—having delivered invited talks at **NIT Jalandhar**, **IIT Ropar**, **PCTE Ludhiana**, **GNDEC Ludhiana**, and **LM Thapar School of Management**, and served four years as **Stage Secretary** for the Air Force Association, Amritsar Chapter."
     },
     "manifesto": [
-        "RADICAL TRANSPARENCY",
-        "INTENTIONAL MINIMALISM",
-        "ARCHITECTURAL INTEGRITY",
+        "ENGINEERED PRECISION",
+        "DATA-DRIVEN CLARITY",
+        "MODULAR ARCHITECTURE",
         "FIRST PRINCIPLES THINKING",
-        "PERFORMANCE WITHOUT COMPROMISE",
-        "SCALABLE VISION"
+        "MEASURABLE IMPACT",
+        "CONTINUOUS LEADERSHIP"
     ],
     "projects": [
         {
             "id": "1",
-            "title": "Aether Media",
-            "category": "Media Tool",
+            "title": "ClinNutri-AI",
+            "category": "AI / ML Healthcare",
             "year": "2026",
-            "description": "Aether Media is a media processing tool that allows users to batch convert, compress, resize, and rename media files (video, audio, image) quickly, securely, and easily.\n\nBuilt on the performance of Rust and the lightweight nature of Tauri. Using the power of FFmpeg in the background, it offers complex media operations with a modern interface. Your files are never uploaded to a server; all processes take place entirely locally on your own device.",
-            "image": "/projects/20260427093247885.jpg",
-            "repo": "https://github.com/xkintaro/aether-media",
+            "description": "An interactive healthcare analytics web app predicting micronutrient deficiencies across Vitamins A, B6, B12, C, D, and Iron using Logistic Regression models (86–90% accuracy), paired with Google Gemini 2.5 Flash for personalized Indian dietary and lifestyle coaching.",
+            "image": "/projects/clin-nutri-ai.jpg",
+            "repo": "https://github.com/NobleSingh/ClinNutri-AI",
             "stack": [
-                "FFmpeg",
-                "Rust",
-                "Tauri",
-                "React",
-                "TailwindCSS"
+                "Python",
+                "Scikit-learn",
+                "Streamlit",
+                "Google Gemini",
+                "Pandas",
+                "Joblib"
             ]
         },
         {
             "id": "2",
-            "title": "Aether JS",
-            "category": "Library",
+            "title": "SourceMind-RAG",
+            "category": "Full-Stack RAG Workspace",
             "year": "2026",
-            "description": "Aether JS is a headless, utility-first JavaScript interaction controller designed for modern web development. It enables you to build fully accessible (a11y) UIs—like modals, tabs, and accordions—using only HTML data-aether-* attributes, without writing complex JavaScript. Perfectly suited for TailwindCSS and similar frameworks, it focuses on state management while leaving the styling entirely to you. Features include focus trapping, dynamic DOM observation, URL syncing, and theme management.",
-            "image": "/projects/20260427093247620.jpg",
-            "demo": "https://xkintaro.github.io/aether-js-documentation/en.html",
-            "repo": "https://github.com/xkintaro/aether-js",
+            "description": "An open-source NotebookLM-style Retrieval Augmented Generation workspace supporting PDF, DOCX, CSV, and web URL ingestion with SSRF protection, hybrid BM25 + Qdrant vector search, Neo4j episodic graph memory, and SSE streaming citations.",
+            "image": "/projects/notebooklm-clone.jpg",
+            "repo": "https://github.com/NobleSingh/SourceMind-RAG",
             "stack": [
-                "JavaScript"
+                "React 19",
+                "Tailwind CSS",
+                "Bun",
+                "Express 5",
+                "MongoDB",
+                "Qdrant",
+                "Neo4j"
             ]
         },
         {
             "id": "3",
-            "title": "File Manager",
-            "category": "Web Application",
-            "year": "2025",
-            "description": "File Manager is a self-hosted file management application with a cyberpunk-inspired interface. It lets you upload, organize, tag, and filter any type of file through a sleek, modern web interface backed by SQLite — no external database required.\n\nAll files are stored locally on your machine — no cloud, no third-party servers. Upload your files, assign tags and keywords, and find them instantly with powerful filtering. The application automatically generates thumbnails for images and videos, giving you a visual overview of your entire archive.",
-            "image": "/projects/20260305210513749.jpg",
-            "repo": "https://github.com/xkintaro/file-manager",
+            "title": "VisionScribe-AI",
+            "category": "Deep Learning & Full-Stack",
+            "year": "2026",
+            "description": "A full-stack deep learning web application that generates natural-language captions for uploaded images, featuring a React frontend, Node.js/Express JWT authentication backend, MongoDB persistence, and a Python ML inference server.",
+            "image": "/projects/visionscribe-ai.jpg",
+            "repo": "https://github.com/NobleSingh/VisionScribe-AI",
             "stack": [
                 "React",
-                "TailwindCSS",
                 "Node.js",
-                "SQLite"
+                "Express.js",
+                "MongoDB",
+                "Python",
+                "JWT"
+            ]
+        },
+        {
+            "id": "4",
+            "title": "ResumeIQ-NLP",
+            "category": "NLP & Career Analytics",
+            "year": "2025",
+            "description": "An AI resume parser and career recommendation platform built with Python, Streamlit, spaCy, NLTK, and MySQL. Extracts structured candidate details from PDFs, scores resumes, predicts roles, and renders an admin Plotly analytics portal.",
+            "image": "/projects/resumeiq-nlp.jpg",
+            "repo": "https://github.com/NobleSingh/ResumeIQ-NLP",
+            "stack": [
+                "Python",
+                "Streamlit",
+                "spaCy",
+                "NLTK",
+                "Plotly",
+                "MySQL"
+            ]
+        },
+        {
+            "id": "5",
+            "title": "NeuroStage-ML",
+            "category": "Medical AI / ML",
+            "year": "2025",
+            "description": "A neuroimaging and clinical machine learning pipeline that classifies Cognitive Normal, Alzheimer Disease, and Late Mild Cognitive Impairment patients by merging multi-sheet clinical, cognitive, ApoE4, and 361 brain structure features with a Random Forest classifier.",
+            "image": "/projects/alzheimer-detection.jpg",
+            "repo": "https://github.com/NobleSingh/NeuroStage-ML",
+            "stack": [
+                "Python",
+                "Scikit-learn",
+                "Random Forest",
+                "Pandas",
+                "NumPy",
+                "Matplotlib"
+            ]
+        },
+        {
+            "id": "6",
+            "title": "CardioPulse-Predict",
+            "category": "Healthcare Predictive ML",
+            "year": "2025",
+            "description": "A supervised machine learning model predicting heart failure mortality risk from clinical patient biomarkers using Logistic Regression, achieving 84% test accuracy with full confusion matrix and classification evaluation.",
+            "image": "/projects/cardiopulse-predict.jpg",
+            "repo": "https://github.com/NobleSingh/CardioPulse-Predict",
+            "stack": [
+                "Python",
+                "Scikit-learn",
+                "Pandas",
+                "NumPy",
+                "Seaborn",
+                "Matplotlib"
+            ]
+        },
+        {
+            "id": "7",
+            "title": "CampusCore-Java",
+            "category": "Enterprise Desktop App",
+            "year": "2024",
+            "description": "A Java Swing desktop management system for student records, lecturer directories, academic scores, and library catalogs, built with role-based authentication, OOP architecture, and MySQL/JDBC connectivity.",
+            "image": "/projects/campuscore-java.jpg",
+            "repo": "https://github.com/NobleSingh/CampusCore-Java",
+            "stack": [
+                "Java",
+                "Java Swing",
+                "MySQL",
+                "JDBC",
+                "Apache Ant"
             ]
         }
     ],
     "roadmap": [
         {
             "id": "01",
-            "year": "2022",
-            "description": "I first got introduced to software development in high school. I learned the fundamentals and logic of programming using C# in an object-oriented programming class.",
+            "year": "2021",
+            "description": "Completed a Software Development Internship and structured Front-End Web Development Training at Bharat Heavy Electricals Limited (BHEL), IVP Goindwal, gaining early enterprise software exposure prior to university.",
             "stack": [
-                "C#"
+                "HTML5",
+                "CSS3",
+                "JavaScript"
             ]
         },
         {
             "id": "02",
-            "year": "2023",
-            "description": "I started developing static and dynamic websites by learning HTML, CSS, and ASP.NET. During this period, I also learned how to use databases in my projects.",
+            "year": "2022",
+            "description": "Graduated Class XII (CBSE, 92.6%) and began my B.Tech. in Computer Engineering at Guru Nanak Dev University (GNDU), Amritsar. Also started serving as Stage Secretary (Volunteer) for the Air Force Association, Amritsar Chapter.",
             "stack": [
-                "HTML",
-                "CSS",
-                "ASP.NET",
-                "MySQL"
+                "C++",
+                "Java",
+                "OOP"
             ]
         },
         {
             "id": "03",
             "year": "2024",
-            "description": "It was my last year of high school. I significantly improved my UI development skills with CSS and continued working with ASP.NET at my internship.",
+            "description": "Built CampusCore-Java and deepened core computer science foundations across Data Structures, Algorithms, Operating Systems, RDBMS, Computer Architecture, and Cloud Computing.",
             "stack": [
-                "HTML",
-                "CSS",
-                "ASP.NET",
-                "MySQL"
+                "Java",
+                "SQL",
+                "MySQL",
+                "ASP.NET"
             ]
         },
         {
             "id": "04",
             "year": "2025",
-            "description": "After high school, I turned to modern technologies like React, Node.js, Tailwind CSS, and MongoDB. During this period, I developed many websites and applications. Additionally, I started writing various tools in Python for my personal use.",
+            "description": "Expanded into Data Science, NLP, and Medical AI—building ResumeIQ-NLP, NeuroStage-ML, and CardioPulse-Predict—and spoke as an Invited Speaker at NIT Jalandhar on bridging the campus-to-corporate skills gap.",
             "stack": [
-                "React",
-                "Node.js",
-                "TailwindCSS",
-                "MongoDB"
+                "Python",
+                "Pandas",
+                "Scikit-learn",
+                "Power BI"
             ]
         },
         {
             "id": "05",
             "year": "2026",
-            "description": "I started working as an intern at PostAjans, where I focused mainly on Laravel. In addition, I develop web projects using Next.js in my free time and build various personal projects utilizing technologies like Tauri and FFmpeg.",
+            "description": "Completed B.Tech. Computer Engineering (9.20 CGPA, 3rd University Rank), earned 10.00 SGPA (O Grade) during Industrial Training at BHEL, built ClinNutri-AI, SourceMind-RAG, and VisionScribe-AI, and delivered invited talks at IIT Ropar, PCTE, GNDEC, and LM Thapar.",
             "stack": [
-                "Laravel",
-                "Next.js",
-                "PostgreSQL"
+                "React",
+                "Node.js",
+                "MongoDB",
+                "Machine Learning"
             ]
         }
     ]

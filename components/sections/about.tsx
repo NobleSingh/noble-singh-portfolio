@@ -18,7 +18,7 @@ export default function About() {
                 <div className="flex flex-col xl:flex-row gap-12 xl:gap-32">
 
                     <div className="xl:w-1/4">
-                        <div className="flex flex-col gap-4 sticky top-32">
+                        <div className="flex flex-col gap-4 xl:sticky xl:top-32">
 
                             <BlurReveal>
                                 <span className="title-counter">
@@ -33,7 +33,7 @@ export default function About() {
                             </BlurReveal>
 
                             <BlurReveal>
-                                <div className="mt-8 hidden xl:block">
+                                <div className="mt-6 flex justify-center xl:justify-start">
                                     <HangingProfile />
                                 </div>
                             </BlurReveal>

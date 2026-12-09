@@ -35,7 +35,30 @@ export default function SmoothScroll({
 
     rafId = requestAnimationFrame(raf);
 
+    const handleAnchorClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest('a[href^="#"]') as HTMLAnchorElement | null;
+      if (!anchor) return;
+      const hash = anchor.getAttribute("href");
+      if (!hash || hash === "#") return;
+      if (hash === "#top" || hash === "#home") {
+        e.preventDefault();
+        lenisInstance.scrollTo(0);
+        window.history.replaceState(null, "", "#home");
+        return;
+      }
+      const el = document.querySelector(hash);
+      if (el instanceof HTMLElement) {
+        e.preventDefault();
+        lenisInstance.scrollTo(el, { offset: 0 });
+        window.history.replaceState(null, "", hash);
+      }
+    };
+
+    document.addEventListener("click", handleAnchorClick);
+
     return () => {
+      document.removeEventListener("click", handleAnchorClick);
       cancelAnimationFrame(frameId);
       cancelAnimationFrame(rafId);
       lenisInstance.destroy();

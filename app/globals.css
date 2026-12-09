@@ -48,6 +48,7 @@
   --breakpoint-3xl: 1920px;
   --spacing-container: var(--container-spacing);
   --animate-scroll: scroll 60s linear infinite;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 @keyframes scroll {
@@ -93,46 +94,46 @@
 /* shadcn-ui only */
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --background: #f6f4f0;
+  --foreground: #171412;
+  --card: #efe9df;
+  --card-foreground: #171412;
+  --popover: #fbf9f5;
+  --popover-foreground: #171412;
+  --primary: #ff4829;
+  --primary-foreground: #f6f4f0;
+  --secondary: #efe9df;
+  --secondary-foreground: #171412;
+  --muted: #efe9df;
+  --muted-foreground: #77716e;
+  --accent: #efe9df;
+  --accent-foreground: #171412;
+  --destructive: #ff4829;
+  --border: rgb(23 20 18 / 0.14);
+  --input: rgb(23 20 18 / 0.18);
+  --ring: #ff4829;
 }
 
 /* shadcn-ui only */
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --background: #171412;
+  --foreground: #f6f4f0;
+  --card: #221e1b;
+  --card-foreground: #f6f4f0;
+  --popover: #221e1b;
+  --popover-foreground: #f6f4f0;
+  --primary: #ff4829;
+  --primary-foreground: #f6f4f0;
+  --secondary: #221e1b;
+  --secondary-foreground: #f6f4f0;
+  --muted: #221e1b;
+  --muted-foreground: #a8a19d;
+  --accent: #221e1b;
+  --accent-foreground: #f6f4f0;
+  --destructive: #ff4829;
+  --border: rgb(246 244 240 / 0.12);
+  --input: rgb(246 244 240 / 0.16);
+  --ring: #ff4829;
 }
 
 @layer base {
@@ -162,7 +163,11 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
   }
 
   ::selection {
@@ -173,7 +178,7 @@
 @layer components {
 
   .title {
-    @apply text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tighter text-foreground uppercase leading-none;
+    @apply text-4xl lg:text-5xl xl:text-6xl font-black tracking-tighter text-foreground uppercase leading-none;
   }
 
   .title-counter {

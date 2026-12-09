@@ -114,7 +114,7 @@ const TimelineNode = ({ item, isEven }: { item: RoadmapItem, isEven: boolean }) 
                         </span>
 
                         <div className="flex flex-col gap-3 relative z-10">
-                            <h3 className="text-4xl md:text-5xl lg:text-6xl tracking-tighter font-serif italic font-semibold text-foreground uppercase mt-2 group-hover:text-primary transition-colors duration-500">
+                            <h3 className="text-4xl md:text-5xl lg:text-6xl tracking-tighter font-black text-foreground uppercase mt-2 group-hover:text-primary transition-colors duration-500">
                                 {item.year}
                             </h3>
 

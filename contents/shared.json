@@ -1,25 +1,21 @@
 {
     "contact": {
-        "location": "Konya, Türkiye",
-        "email": "mustafw42@gmail.com",
-        "phone": "Not added yet."
+        "location": "Amritsar, Punjab, India",
+        "email": "noblesingh2003@gmail.com",
+        "phone": "+91 95014 39584"
     },
     "social": [
         {
             "label": "GitHub",
-            "href": "https://github.com/xkintaro"
+            "href": "https://github.com/NobleSingh"
         },
         {
-            "label": "Discord",
-            "href": "https://discord.gg/NSQk27Zdkv"
+            "label": "LinkedIn",
+            "href": "https://www.linkedin.com/in/noble-singh-6248aa295"
         },
         {
-            "label": "Instagram",
-            "href": "https://instagram.com/xkintaro"
-        },
-        {
-            "label": "Linkedin",
-            "href": "https://www.linkedin.com/in/mustafa-tasal/"
+            "label": "Gmail",
+            "href": "mailto:noblesingh2003@gmail.com"
         }
     ],
     "stack": {
@@ -30,30 +26,14 @@
                 "featured": true
             },
             {
-                "name": "Next.js",
-                "icon": "/stack/nextjs.svg",
-                "featured": true
-            },
-            {
                 "name": "Tailwind CSS",
                 "icon": "/stack/tailwindcss.svg",
                 "featured": true
             },
             {
-                "name": "Bootstrap",
-                "icon": "/stack/bootstrap.svg"
-            },
-            {
-                "name": "Framer Motion",
-                "icon": "/stack/framermotion.svg"
-            },
-            {
-                "name": "TypeScript",
-                "icon": "/stack/typescript.svg"
-            },
-            {
                 "name": "JavaScript",
-                "icon": "/stack/javascript.svg"
+                "icon": "/stack/javascript.svg",
+                "featured": true
             },
             {
                 "name": "HTML5",
@@ -62,47 +42,62 @@
             {
                 "name": "CSS3",
                 "icon": "/stack/css3.svg"
+            },
+            {
+                "name": "Streamlit",
+                "icon": "/stack/streamlit.svg"
             }
         ],
         "backend": [
             {
-                "name": "Node.js",
-                "icon": "/stack/nodejs.svg"
-            },
-            {
-                "name": "PHP",
-                "icon": "/stack/php.svg"
-            },
-            {
-                "name": "Laravel",
-                "icon": "/stack/laravel.svg",
+                "name": "Python",
+                "icon": "/stack/python.svg",
                 "featured": true
+            },
+            {
+                "name": "Node.js",
+                "icon": "/stack/nodejs.svg",
+                "featured": true
+            },
+            {
+                "name": "Express.js",
+                "icon": "/stack/express.svg"
+            },
+            {
+                "name": "Bun",
+                "icon": "/stack/bun.svg"
+            },
+            {
+                "name": "Java",
+                "icon": "/stack/java.svg"
+            },
+            {
+                "name": "C++",
+                "icon": "/stack/cpp.svg"
             },
             {
                 "name": "ASP.NET",
                 "icon": "/stack/aspnet.svg"
             },
             {
-                "name": "Rust",
-                "icon": "/stack/rust.svg"
+                "name": "Scikit-learn",
+                "icon": "/stack/scikitlearn.svg",
+                "featured": true
             },
             {
-                "name": "C#",
-                "icon": "/stack/csharp.svg"
+                "name": "Pandas",
+                "icon": "/stack/pandas.svg",
+                "featured": true
             },
             {
-                "name": "Python",
-                "icon": "/stack/python.svg"
-            },
-            {
-                "name": "Discord.js",
-                "icon": "/stack/discordjs.svg"
+                "name": "NumPy",
+                "icon": "/stack/numpy.svg"
             }
         ],
         "database": [
             {
-                "name": "PostgreSQL",
-                "icon": "/stack/postgresql.svg",
+                "name": "MongoDB",
+                "icon": "/stack/mongodb.svg",
                 "featured": true
             },
             {
@@ -111,16 +106,20 @@
                 "featured": true
             },
             {
-                "name": "MongoDB",
-                "icon": "/stack/mongodb.svg"
+                "name": "SQL",
+                "icon": "/stack/sql.svg"
             },
             {
-                "name": "Prisma",
-                "icon": "/stack/prisma.svg"
+                "name": "Qdrant",
+                "icon": "/stack/qdrant.svg"
             },
             {
-                "name": "Neon",
-                "icon": "/stack/neon.png"
+                "name": "Neo4j",
+                "icon": "/stack/neo4j.svg"
+            },
+            {
+                "name": "Power BI",
+                "icon": "/stack/powerbi.svg"
             }
         ],
         "tools": [
@@ -129,14 +128,17 @@
                 "icon": "/stack/git.svg"
             },
             {
-                "name": "Vercel",
-                "icon": "/stack/vercel.svg"
+                "name": "Selenium",
+                "icon": "/stack/selenium.svg"
             },
             {
-                "name": "Tauri",
-                "icon": "/stack/tauri.svg"
+                "name": "Jupyter Notebook",
+                "icon": "/stack/jupyter.svg"
+            },
+            {
+                "name": "VS Code",
+                "icon": "/stack/vscode.svg"
             }
         ]
     }
 }
-

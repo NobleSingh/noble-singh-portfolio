@@ -1,6 +1,5 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
-import { InteractiveParticles } from "@/components/effects/interactive-particles";
 
 interface NotFoundContentProps {
     dict: {
@@ -8,47 +7,84 @@ interface NotFoundContentProps {
             title: string;
             description: string;
             goHome: string;
-        }
+        };
     };
 }
 
 export function NotFoundContent({ dict }: NotFoundContentProps) {
     return (
-        <div className="relative w-full h-screen flex flex-col justify-center items-center text-center px-container overflow-hidden bg-background">
-            <InteractiveParticles />
+        <div className="min-h-svh w-full bg-background text-foreground flex flex-col justify-between px-container py-6 sm:py-8">
+            <header className="mx-auto w-full max-w-[1440px] flex items-center justify-between gap-4">
+                <Link
+                    href="/en"
+                    className="font-sans text-2xl sm:text-3xl font-black tracking-[-0.045em] uppercase text-primary transition-opacity hover:opacity-80"
+                >
+                    NOBLE
+                </Link>
 
-            <div className="relative z-20 flex flex-col items-center justify-center max-w-2xl px-4">
+                <p className="hidden sm:inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.18em] uppercase text-muted-foreground">
+                    <span className="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden />
+                    Amritsar
+                    <span className="text-primary" aria-hidden>·</span>
+                    <span className="text-foreground">Software Engineer</span>
+                </p>
 
-                <div className="relative select-none flex items-center justify-center">
-                    <h1 className="text-[9rem] sm:text-[12rem] md:text-[15rem] font-black tracking-tighter leading-none text-foreground/5 dark:text-foreground/5 font-sans">
-                        404
-                    </h1>
+                <Link
+                    href="/en"
+                    className="text-xs font-medium uppercase tracking-[0.14em] text-foreground hover:text-primary transition-colors"
+                >
+                    Home
+                </Link>
+            </header>
 
-                    <span className="absolute text-2xl sm:text-3xl md:text-4xl font-black tracking-[0.25em] text-foreground uppercase drop-shadow-sm font-sans animate-pulse">
-                        {dict.notFound.title}
-                    </span>
-                </div>
+            <main className="mx-auto w-full max-w-[1440px] py-16 sm:py-24 flex flex-col items-start">
+                <span className="title-counter mb-4">[404]</span>
 
-                <p className="text-muted-foreground text-sm sm:text-base font-light leading-relaxed max-w-md mb-8 select-none">
+                <h1 className="font-sans font-black uppercase tracking-tighter leading-[0.86] text-[clamp(4.5rem,18vw,13rem)] text-primary select-none">
+                    404
+                </h1>
+
+                <h2 className="title mt-3 sm:mt-4">
+                    {dict.notFound.title}
+                </h2>
+
+                <hr className="w-14 h-[2px] bg-primary border-0 my-6 sm:my-8" />
+
+                <p className="text-base sm:text-lg text-muted-foreground font-light leading-relaxed max-w-md mb-8 sm:mb-10">
                     {dict.notFound.description}
                 </p>
 
-                <div>
+                <div className="flex flex-wrap items-center gap-6">
                     <Link
-                        href="/"
-                        className="w-fit group relative flex h-12 sm:h-14 cursor-pointer items-center justify-center overflow-hidden rounded-full border border-border/50 bg-foreground px-6 sm:px-8 text-background transition-all duration-500 ease-out hover:bg-background hover:border-foreground/30 hover:text-foreground shadow-2xl hover:-translate-y-0.5"
+                        href="/en"
+                        className="group inline-flex h-12 items-center gap-3.5 rounded-full border border-foreground/35 pl-5 pr-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-foreground transition-all duration-300 hover:border-foreground hover:bg-foreground hover:text-background"
                     >
-                        <div className="absolute inset-0 flex h-full w-full justify-center -translate-x-full -skew-x-12 group-hover:duration-1000 group-hover:translate-x-full">
-                            <div className="relative h-full w-8 bg-background/20 dark:bg-foreground/10" />
-                        </div>
-                        <span className="relative z-10 flex items-center gap-2 text-xs font-bold tracking-[0.15em] uppercase">
-                            {dict.notFound.goHome}
-                            <ArrowRight className="w-3.5 h-3.5 transition-transform duration-500 group-hover:translate-x-1" />
+                        <span>{dict.notFound.goHome}</span>
+                        <span className="grid h-9 w-9 place-items-center rounded-full bg-primary text-primary-foreground transition-transform duration-300 group-hover:scale-105">
+                            <ArrowUpRight className="h-4 w-4" />
                         </span>
                     </Link>
-                </div>
-            </div>
 
+                    <div className="flex items-center gap-3 text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">
+                        <Link href="/en#projects" className="hover:text-foreground transition-colors">
+                            Projects
+                        </Link>
+                        <span className="text-primary" aria-hidden>/</span>
+                        <Link href="/en#about" className="hover:text-foreground transition-colors">
+                            About
+                        </Link>
+                        <span className="text-primary" aria-hidden>/</span>
+                        <Link href="/en#contact" className="hover:text-foreground transition-colors">
+                            Contact
+                        </Link>
+                    </div>
+                </div>
+            </main>
+
+            <footer className="mx-auto w-full max-w-[1440px] flex items-center justify-between border-t border-border pt-4 text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
+                <span>© 2026 Noble Singh</span>
+                <span>Software Engineer</span>
+            </footer>
         </div>
     );
 }

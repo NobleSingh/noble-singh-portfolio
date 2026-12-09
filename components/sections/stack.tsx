@@ -33,10 +33,10 @@ export default function Stack() {
     ];
 
     return (
-        <section className="w-full bg-background text-foreground overflow-hidden relative py-16 md:py-24 lg:py-32 xl:py-40 2xl:py-36">
+        <section className="w-full bg-background text-foreground overflow-hidden relative py-10 md:py-14 lg:py-16">
 
             <div className="h-full flex flex-col px-container container mx-auto">
-                <div className="flex flex-col gap-4 mb-16">
+                <div className="flex flex-col gap-2 mb-6 md:mb-10">
                     <BlurReveal>
                         <span className="title-counter">[002]</span>
                     </BlurReveal>
@@ -46,11 +46,11 @@ export default function Stack() {
                     </BlurReveal>
                 </div>
 
-                <div className="flex flex-col gap-container mb-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-10 lg:gap-y-8 lg:gap-x-14">
                     {categories.map((category, catIndex) => (
                         <BlurReveal key={category.title}>
                             <div>
-                                <div className="flex items-center gap-3 mb-6">
+                                <div className="flex items-center gap-2.5 mb-2.5 md:mb-3.5">
                                     <span className="text-[10px] font-mono tracking-widest text-muted-foreground/40">
                                         0{catIndex + 1}
                                     </span>
@@ -59,15 +59,15 @@ export default function Stack() {
                                     </h3>
                                 </div>
 
-                                <div className="flex items-center gap-6 flex-wrap mb-6">
+                                <div className="flex items-center gap-x-4 gap-y-1 md:gap-x-5 md:gap-y-2 flex-wrap">
                                     {category.items.map((item: StackItem) => (
                                         <HoverCard key={item.name} openDelay={50} closeDelay={50}>
                                             <HoverCardTrigger asChild>
-                                                <div className="group flex items-center gap-3 py-2.5 px-1 shrink-0 cursor-default">
+                                                <div className="group flex items-center gap-2 py-1 md:py-1.5 px-0.5 shrink-0 cursor-default">
                                                     <div className="transition-all duration-500 ease-out opacity-50 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
-                                                        <Image src={item.icon} alt={item.name} width={20} height={20} unoptimized={item.icon.endsWith('.svg')} />
+                                                        <Image src={item.icon} alt={item.name} width={18} height={18} unoptimized={item.icon.endsWith('.svg')} />
                                                     </div>
-                                                    <span className="text-sm tracking-wide text-muted-foreground transition-colors duration-500 ease-out group-hover:text-foreground">
+                                                    <span className="text-xs sm:text-sm tracking-wide text-muted-foreground transition-colors duration-500 ease-out group-hover:text-foreground">
                                                         {item.name}
                                                     </span>
                                                 </div>
