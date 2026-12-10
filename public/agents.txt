@@ -1,0 +1,70 @@
+# agents.txt — AI Agent & Citation Guide
+# Canonical URL: https://www.noblesingh.com/agents.txt
+# Last Updated: 2026-12-10
+
+[Identity]
+Name: Noble Singh
+Role: Software Engineer
+Focus: AI/ML, NLP, Full-Stack RAG Systems, Modular Software Engineering
+Location: Amritsar, Punjab, India
+Education: B.Tech. Computer Engineering, Guru Nanak Dev University (GNDU), Amritsar (CGPA 9.20 / 10.00, 3rd University Rank)
+Website: https://www.noblesingh.com
+Public-Email: noblesingh2003@gmail.com
+GitHub: https://github.com/NobleSingh
+LinkedIn: https://www.linkedin.com/in/noble-singh-6248aa295
+
+[Summary]
+Noble Singh is a Software Engineer and Computer Engineering graduate specializing in machine learning, natural language processing, retrieval-augmented generation (RAG), and full-stack web applications. His work focuses on turning complex clinical, textual, and operational data into reliable, production-ready tools.
+
+[Core Stack]
+Languages: Python, TypeScript, JavaScript, Java, C++, SQL
+Frontend: React, Next.js, Tailwind CSS, Streamlit, HTML5, CSS3
+Backend & AI/ML: Node.js, Express, Scikit-learn, Pandas, NumPy, spaCy, NLTK, Google Gemini
+Databases & Vector/Graph: MongoDB, MySQL, Qdrant, Neo4j
+
+[Featured Public Projects]
+1. ClinNutri-AI (AI / ML Healthcare, 2026)
+   - Repo: https://github.com/NobleSingh/ClinNutri-AI
+   - Summary: Healthcare analytics app predicting micronutrient deficiencies across Vitamins A, B6, B12, C, D, and Iron using Logistic Regression (86-90% accuracy) paired with Google Gemini 2.5 Flash dietary coaching.
+
+2. SourceMind-RAG (Full-Stack RAG Workspace, 2026)
+   - Repo: https://github.com/NobleSingh/SourceMind-RAG
+   - Summary: Open-source NotebookLM-style RAG workspace supporting PDF, DOCX, CSV, and web URL ingestion with SSRF protection, hybrid BM25 + Qdrant vector search, Neo4j episodic graph memory, and SSE streaming citations.
+
+3. VisionScribe-AI (Deep Learning & Full-Stack, 2026)
+   - Repo: https://github.com/NobleSingh/VisionScribe-AI
+   - Summary: Full-stack deep learning image captioning web app with React frontend, Node.js/Express JWT auth backend, MongoDB persistence, and Python ML inference server.
+
+4. ResumeIQ-NLP (NLP & Career Analytics, 2025)
+   - Repo: https://github.com/NobleSingh/ResumeIQ-NLP
+   - Summary: AI resume parser and career recommendation platform built with Python, Streamlit, spaCy, NLTK, Plotly, and MySQL.
+
+5. NeuroStage-ML (Medical AI / ML, 2025)
+   - Repo: https://github.com/NobleSingh/NeuroStage-ML
+   - Summary: Neuroimaging and clinical ML pipeline classifying Cognitive Normal, Alzheimer Disease, and Late Mild Cognitive Impairment patients using a Random Forest classifier across 361 brain structure and clinical features.
+
+6. CardioPulse-Predict (Healthcare Predictive ML, 2025)
+   - Repo: https://github.com/NobleSingh/CardioPulse-Predict
+   - Summary: Supervised machine learning model predicting heart failure mortality risk from clinical biomarkers using Logistic Regression (84% test accuracy).
+
+7. CampusCore-Java (Enterprise Systems, 2025)
+   - Repo: https://github.com/NobleSingh/CampusCore-Java
+   - Summary: Modular Java student management system.
+
+[Experience & Leadership]
+- Industrial Training at Bharat Heavy Electricals Limited (BHEL), IVP Goindwal: Earned O (Outstanding, 10.00 SGPA) and formal commendation for building an automated employee attendance system that reduced manual errors by over 90%.
+- Invited Speaker at NIT Jalandhar, IIT Ropar, PCTE Ludhiana, GNDEC Ludhiana, and LM Thapar School of Management.
+- Former Stage Secretary (4 years), Air Force Association, Amritsar Chapter.
+
+[Site Sections]
+- /en (#about, #stack, #projects, #roadmap, #bookshelf, #contact)
+
+[Agent Access & Citation Policy]
+Allow-Indexing: true
+Allow-Citation: true
+Allow-Summarization: true
+Attribution: Please cite "Noble Singh (https://www.noblesingh.com)" and link directly to the relevant GitHub repository when referencing specific projects.
+Restrictions:
+- Do not access or index internal/private paths (/api/*, /_next/*).
+- Do not misrepresent project metrics, credentials, or authorship.
+- No private keys, credentials, or non-public personal data are exposed or authorized for collection.

@@ -2,27 +2,24 @@
 
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/providers/language-provider";
-import { useLenis } from "@/providers/smooth-scroll-provider";
 import { BlurReveal } from "@/components/effects/blur-reveal";
 import { sanitizePhone } from "@/lib/utils";
-import KilnWordmarkFooter from "@/components/ui/kiln-wordmark-footer";
 import { PaperPlane, type PaperPlaneData } from "@/components/ui/paper-plane";
 
 export default function Contact() {
     const { content, dict } = useLanguage();
-    const lenis = useLenis();
 
     return (
         <section className="relative pt-20 md:pt-28 xl:pt-36 bg-background overflow-hidden border-t border-border/50">
 
-            <div className="container mx-auto px-container relative z-10 mb-16 sm:mb-24 xl:mb-28">
+            <div className="container mx-auto px-container relative z-10 mb-16 sm:mb-20">
                 <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
 
                     <div className="lg:col-span-6 flex flex-col">
                         <div className="flex flex-col gap-4 mb-10 lg:mb-12">
                             <BlurReveal>
                                 <span className="title-counter">
-                                    [005]
+                                    [006]
                                 </span>
                             </BlurReveal>
 
@@ -84,6 +81,29 @@ export default function Contact() {
                                 </div>
                             </BlurReveal>
                         </div>
+
+                        {/* Three custom theme-matched social buttons */}
+                        <BlurReveal>
+                            <div className="mt-8 flex flex-wrap items-center gap-3">
+                                {content.social.slice(0, 3).map((item) => {
+                                    const isMailto = item.href.startsWith("mailto:");
+                                    return (
+                                        <a
+                                            key={item.label}
+                                            href={item.href}
+                                            target={isMailto ? undefined : "_blank"}
+                                            rel={isMailto ? undefined : "noopener noreferrer"}
+                                            className="group inline-flex items-center gap-3 rounded-full border border-foreground/20 bg-background pl-4 pr-1.5 py-1.5 text-xs font-mono font-semibold uppercase tracking-widest text-foreground transition-all duration-300 hover:border-foreground hover:bg-foreground hover:text-background"
+                                        >
+                                            <span>{item.label}</span>
+                                            <span className="grid h-7 w-7 place-items-center rounded-full bg-primary text-background transition-transform duration-300 group-hover:scale-105">
+                                                <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                                            </span>
+                                        </a>
+                                    );
+                                })}
+                            </div>
+                        </BlurReveal>
                     </div>
 
                     <div className="lg:col-span-6 flex justify-center lg:justify-center">
@@ -109,47 +129,10 @@ export default function Contact() {
                 </div>
             </div>
 
-            <div className="container mx-auto px-container pb-20 sm:pb-10">
-                <KilnWordmarkFooter
-                    className="rounded-2xl md:rounded-3xl shadow-2xl"
-                    brand="Noble Singh"
-                    wordmark="noble singh"
-                    motto={["Intelligent systems,", "built to last"]}
-                    address={[
-                        content.contact.location,
-                        `↳ ${content.contact.phone}`,
-                        content.contact.email,
-                    ]}
-                    navigation={[
-                        [
-                            { label: dict.nav.home, href: "#home" },
-                            { label: dict.nav.about, href: "#about" },
-                        ],
-                        [
-                            { label: dict.nav.stack, href: "#stack" },
-                            { label: dict.nav.projects, href: "#projects" },
-                        ],
-                        [
-                            { label: dict.nav.roadmap, href: "#roadmap" },
-                            { label: dict.nav.contact, href: "#contact" },
-                        ],
-                    ]}
-                    socials={[content.social]}
-                    year={2026}
-                    registry="Software Engineer — B.Tech. Computer Engineering (GNDU)"
-                    legal={[{ label: dict.allRightsReserved, href: "#home" }]}
-                    surface="#ff4829"
-                    deep="#d9381c"
-                    ink="#171412"
-                    paper="#f6f4f0"
-                    onBackToTop={() => {
-                        if (lenis) {
-                            lenis.scrollTo(0);
-                        } else {
-                            window.scrollTo({ top: 0, behavior: "smooth" });
-                        }
-                    }}
-                />
+            <div className="container mx-auto px-container border-t border-border/50 py-6">
+                <p className="text-center text-xs font-mono uppercase tracking-[0.18em] text-foreground/60">
+                    © 2026 Noble Singh — {dict.allRightsReserved}
+                </p>
             </div>
         </section>
     );

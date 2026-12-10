@@ -50,6 +50,8 @@ export interface EliasBook {
   chapter: string
   /** Title of the first chapter */
   chapterTitle: string
+  /** Optional cover image path; when set, replaces the built-in pastel cover art and cover text */
+  coverImage?: string
   /** Opening text shown on the first page when the book is open */
   text: string
 }
@@ -1487,17 +1489,23 @@ const FeaturedBook = () => {
                 <span className='ea-book-hinge'>
                   <m.span className='ea-book-cover' style={{ rotateY: coverRotate }}>
                     <span className='ea-book-cover-front'>
-                      <CoverArt className='ea-book-art' />
-                      <span className='ea-book-title font-ea-display'>
-                        {book.coverLines.map(line => (
-                          <span key={line} className='block'>
-                            {line}
+                      {book.coverImage ? (
+                        <img src={book.coverImage} alt={book.title} className='ea-book-art object-cover' />
+                      ) : (
+                        <>
+                          <CoverArt className='ea-book-art' />
+                          <span className='ea-book-title font-ea-display'>
+                            {book.coverLines.map(line => (
+                              <span key={line} className='block'>
+                                {line}
+                              </span>
+                            ))}
                           </span>
-                        ))}
-                      </span>
-                      <span className='ea-book-byline'>
-                        <span>{`${NAME.first} ${NAME.last}`.trim()}</span>
-                      </span>
+                          <span className='ea-book-byline'>
+                            <span>{`${NAME.first} ${NAME.last}`.trim()}</span>
+                          </span>
+                        </>
+                      )}
                     </span>
                     {/* The inside of the cover, facing the reader once it has swung over: the chapter's opening */}
                     <span className='ea-book-cover-inside'>

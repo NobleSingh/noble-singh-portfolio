@@ -8,6 +8,7 @@
         "stack": "Stack",
         "projects": "Projects",
         "roadmap": "Roadmap",
+        "bookshelf": "Bookshelf",
         "contact": "Contact"
     },
     "title": {
@@ -15,6 +16,7 @@
         "stack": "Stack",
         "projects": "Projects",
         "roadmap": "Roadmap",
+        "bookshelf": "Bookshelf",
         "contact": "Contact"
     },
     "scrollDown": "Scroll",
@@ -29,6 +31,7 @@
     "projectsScrollText": "Scroll to explore",
     "projectsEndText": "End",
     "roadmapDescription": "A roadmap where I share the experiences I've gained throughout my software journey and the technologies I've learned.",
+    "bookshelfDescription": "Books on psychology, leadership, sociology, and communication that shape how I think, lead, and build.",
     "contactIntroText": "Whether we start fresh to bring a project to life or take an existing system further.",
     "sendEmail": "Send an Email",
     "directLine": "Direct Line",
