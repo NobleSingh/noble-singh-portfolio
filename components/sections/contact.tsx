@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/providers/language-provider";
 import { BlurReveal } from "@/components/effects/blur-reveal";
@@ -8,6 +9,7 @@ import { PaperPlane, type PaperPlaneData } from "@/components/ui/paper-plane";
 
 export default function Contact() {
     const { content, dict } = useLanguage();
+    const [sendStatus, setSendStatus] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
     return (
         <section className="relative pt-20 md:pt-28 xl:pt-36 bg-background overflow-hidden border-t border-border/50">
@@ -113,16 +115,46 @@ export default function Contact() {
                                 accent="#ff4829"
                                 watermark={false}
                                 placeholder="Write a message — an opportunity, a project idea, or a hello…"
-                                onSubmit={(data: PaperPlaneData) => {
-                                    const subject = encodeURIComponent(
-                                        `Portfolio inquiry from ${data.name || data.email}`
-                                    );
-                                    const body = encodeURIComponent(
-                                        `${data.message}\n\nFrom: ${data.name || "Visitor"} (${data.email})`
-                                    );
-                                    window.location.href = `mailto:${content.contact.email}?subject=${subject}&body=${body}`;
+                                onSubmit={async (data: PaperPlaneData) => {
+                                    setSendStatus(null);
+                                    try {
+                                        const res = await fetch("/api/contact", {
+                                            method: "POST",
+                                            headers: { "Content-Type": "application/json" },
+                                            body: JSON.stringify(data),
+                                        });
+                                        const json = (await res.json().catch(() => ({}))) as { error?: string };
+                                        if (!res.ok) {
+                                            setSendStatus({
+                                                type: "error",
+                                                text: json.error || "Could not send message. Please email directly.",
+                                            });
+                                            return;
+                                        }
+                                        setSendStatus({
+                                            type: "success",
+                                            text: "Message delivered straight to Noble's inbox.",
+                                        });
+                                    } catch {
+                                        setSendStatus({
+                                            type: "error",
+                                            text: "Network error while sending. Please email directly.",
+                                        });
+                                    }
                                 }}
                             />
+                            {sendStatus && (
+                                <p
+                                    role="status"
+                                    className={`mt-3 text-center text-xs font-mono ${
+                                        sendStatus.type === "error"
+                                            ? "text-primary"
+                                            : "text-foreground/70"
+                                    }`}
+                                >
+                                    {sendStatus.text}
+                                </p>
+                            )}
                         </div>
                     </div>
 
