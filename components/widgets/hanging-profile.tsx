@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Play } from "lucide-react";
 
 interface HangingProfileProps {
@@ -11,8 +11,11 @@ export function HangingProfile({ videoSrc }: HangingProfileProps) {
   const boxRef = useRef<HTMLDivElement>(null);
   const ropeRef = useRef<SVGLineElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
   const wakePhysicsRef = useRef<(() => void) | null>(null);
   const cleanupDragRef = useRef<(() => void) | null>(null);
+  const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
 
   const gravity = 1.2;
   const ropeLength = 180;
@@ -108,12 +111,15 @@ export function HangingProfile({ videoSrc }: HangingProfileProps) {
       ([entry]) => {
         isVisible = entry.isIntersecting;
         if (isVisible) {
+          setShouldLoadVideo(true);
           startLoop();
+          videoRef.current?.play().catch(() => {});
         } else {
           stopLoop();
+          videoRef.current?.pause();
         }
       },
-      { threshold: 0 }
+      { threshold: 0, rootMargin: "300px 0px" }
     );
 
     if (containerRef.current) {
@@ -196,16 +202,28 @@ export function HangingProfile({ videoSrc }: HangingProfileProps) {
           touchAction: "none"
         }}
       >
-        <div className="w-full aspect-video rounded-xl overflow-hidden border border-foreground/15 bg-foreground/5 flex flex-col items-center justify-center gap-1.5 pointer-events-none group-hover:border-foreground/30 transition-colors duration-300">
-          {videoSrc ? (
-            <video
-              src={videoSrc}
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="w-full h-full object-cover"
-            />
+        <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-foreground/15 bg-foreground/5 flex flex-col items-center justify-center gap-1.5 pointer-events-none group-hover:border-foreground/30 transition-colors duration-300">
+          {videoSrc && shouldLoadVideo ? (
+            <>
+              <video
+                ref={videoRef}
+                src={videoSrc}
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                onLoadedData={() => setVideoReady(true)}
+                className={`w-full h-full object-cover transition-opacity duration-500 ${videoReady ? "opacity-100" : "opacity-0"}`}
+              />
+              {!videoReady && (
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-1.5">
+                  <div className="w-9 h-9 rounded-full border border-foreground/20 bg-background/80 flex items-center justify-center">
+                    <Play className="w-4 h-4 text-foreground/60 ml-0.5" />
+                  </div>
+                </div>
+              )}
+            </>
           ) : (
             <>
               <div className="w-9 h-9 rounded-full border border-foreground/20 bg-background/80 flex items-center justify-center">

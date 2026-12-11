@@ -34,7 +34,7 @@ export default function About() {
 
                             <BlurReveal>
                                 <div className="mt-6 flex justify-center xl:justify-start">
-                                    <HangingProfile />
+                                    <HangingProfile videoSrc="/videos/noble_intro_short.mp4" />
                                 </div>
                             </BlurReveal>
 
