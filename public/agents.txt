@@ -31,21 +31,21 @@ Databases & Vector/Graph: MongoDB, MySQL, Qdrant, Neo4j
    - Repo: https://github.com/NobleSingh/SourceMind-RAG
    - Summary: Open-source NotebookLM-style RAG workspace supporting PDF, DOCX, CSV, and web URL ingestion with SSRF protection, hybrid BM25 + Qdrant vector search, Neo4j episodic graph memory, and SSE streaming citations.
 
-3. VisionScribe-AI (Deep Learning & Full-Stack, 2026)
-   - Repo: https://github.com/NobleSingh/VisionScribe-AI
-   - Summary: Full-stack deep learning image captioning web app with React frontend, Node.js/Express JWT auth backend, MongoDB persistence, and Python ML inference server.
+3. PageVault-Library (Full-Stack Digital Library, 2026)
+   - Repo: https://github.com/NobleSingh/PageVault-Library
+   - Summary: Self-hosted digital book library, browser-based PDF/EPUB/comic reader, and metadata manager built with Java, Spring Boot, Angular, TypeScript, MariaDB, and Docker.
 
 4. ResumeIQ-NLP (NLP & Career Analytics, 2025)
    - Repo: https://github.com/NobleSingh/ResumeIQ-NLP
    - Summary: AI resume parser and career recommendation platform built with Python, Streamlit, spaCy, NLTK, Plotly, and MySQL.
 
-5. NeuroStage-ML (Medical AI / ML, 2025)
-   - Repo: https://github.com/NobleSingh/NeuroStage-ML
-   - Summary: Neuroimaging and clinical ML pipeline classifying Cognitive Normal, Alzheimer Disease, and Late Mild Cognitive Impairment patients using a Random Forest classifier across 361 brain structure and clinical features.
+5. StockPulse-Prophet (Time-Series Forecasting, 2025)
+   - Repo: https://github.com/NobleSingh/StockPulse-Prophet
+   - Summary: Real-time stock price forecasting web application built with Python, Flask, and Facebook Prophet time-series modeling for 30-day equity price projections.
 
-6. CardioPulse-Predict (Healthcare Predictive ML, 2025)
-   - Repo: https://github.com/NobleSingh/CardioPulse-Predict
-   - Summary: Supervised machine learning model predicting heart failure mortality risk from clinical biomarkers using Logistic Regression (84% test accuracy).
+6. ShopCraft-Storefront (Responsive E-Commerce UI, 2025)
+   - Repo: https://github.com/NobleSingh/ShopCraft-Storefront
+   - Summary: Responsive multi-page e-commerce storefront web application built with HTML5, CSS3, and vanilla JavaScript.
 
 7. CampusCore-Java (Enterprise Systems, 2025)
    - Repo: https://github.com/NobleSingh/CampusCore-Java
@@ -57,7 +57,7 @@ Databases & Vector/Graph: MongoDB, MySQL, Qdrant, Neo4j
 - Former Stage Secretary (4 years), Air Force Association, Amritsar Chapter.
 
 [Site Sections]
-- /en (#about, #stack, #projects, #roadmap, #bookshelf, #contact)
+- /en (#about, #stack, #projects, #roadmap, #philosophy, #contact)
 
 [Agent Access & Citation Policy]
 Allow-Indexing: true

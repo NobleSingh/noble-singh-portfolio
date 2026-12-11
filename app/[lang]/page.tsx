@@ -5,7 +5,7 @@ import About from "@/components/sections/about";
 import Stack from "@/components/sections/stack";
 import Projects from "@/components/sections/projects";
 import Roadmap from "@/components/sections/roadmap";
-import Bookshelf from "@/components/sections/bookshelf";
+import QuoteSection from "@/components/sections/quote-section";
 import Contact from "@/components/sections/contact";
 
 export default function Home() {
@@ -43,8 +43,8 @@ export default function Home() {
 
           <ManifestoFlow reverse />
 
-          <section id="bookshelf">
-            <Bookshelf />
+          <section id="philosophy">
+            <QuoteSection />
           </section>
 
           <ManifestoFlow />

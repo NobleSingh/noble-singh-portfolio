@@ -40,3 +40,4 @@ Allow: /
 # AI Agent Context File
 # https://www.noblesingh.com/agents.txt
 Host: https://www.noblesingh.com
+Sitemap: https://www.noblesingh.com/sitemap.xml

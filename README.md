@@ -28,10 +28,10 @@ Personal portfolio website of **Noble Singh**, a Software Engineer and Computer 
 
 - **ClinNutri-AI** *(AI / ML Healthcare, 2026)* — Logistic Regression classification models predicting deficiencies across six micronutrients (Vitamins A, B6, B12, C, D, and Iron) with 86–90% accuracy, paired with Google Gemini 2.5 Flash dietary coaching and a Streamlit interface.
 - **SourceMind-RAG** *(Full-Stack RAG Workspace, 2026)* — Retrieval Augmented Generation workspace supporting PDF, DOCX, CSV, and web URL ingestion with SSRF protection, hybrid BM25 + Qdrant vector search, Neo4j graph memory, and SSE streaming citations.
-- **VisionScribe-AI** *(Deep Learning & Full-Stack, 2026)* — Full-stack image captioning web application with React, Node.js/Express JWT auth, MongoDB storage, and a Python deep-learning inference server.
+- **PageVault-Library** *(Full-Stack Digital Library, 2026)* — Self-hosted digital book library, PDF/EPUB/comic reader, and metadata manager built with Java, Spring Boot, Angular, TypeScript, MariaDB, and Docker.
 - **ResumeIQ-NLP** *(NLP & Career Analytics, 2025)* — AI resume parser and career recommender using Python, Streamlit, spaCy, NLTK, Plotly, and MySQL.
-- **NeuroStage-ML** *(Medical AI / ML, 2025)* — Multi-sheet clinical, cognitive, ApoE4, and 361-feature neuroimaging Random Forest classifier.
-- **CardioPulse-Predict** *(Healthcare Predictive ML, 2025)* — Supervised Logistic Regression heart failure mortality predictor (84% test accuracy).
+- **StockPulse-Prophet** *(Time-Series Forecasting, 2025)* — Real-time stock price forecasting web app built with Python, Flask, and Facebook Prophet for 30-day equity price projections.
+- **ShopCraft-Storefront** *(Responsive E-Commerce UI, 2025)* — Responsive multi-page e-commerce storefront web application built with HTML5, CSS3, and vanilla JavaScript.
 - **CampusCore-Java** *(Enterprise Desktop App, 2024)* — Java Swing & MySQL/JDBC student, lecturer, score, and library management system.
 
 ---

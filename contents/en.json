@@ -2,7 +2,7 @@
     "about": {
         "intro": "I'm a *Software Engineer* building **intelligent systems and data-driven applications**.",
         "description": "Computer Engineering graduate (CGPA 9.20, 3rd University Rank) focused on **AI/ML, full-stack RAG systems**, and **modular software engineering**. I build reliable systems that turn complex data into practical tools.",
-        "full": "Hi, I'm **Noble Singh**, a Computer Engineering graduate from **Guru Nanak Dev University (GNDU), Amritsar** (CGPA **9.20 / 10.00**, **Third Rank in University**).\n\nI build across **AI/ML, NLP, and Full-Stack Web Engineering**—from hybrid RAG workspaces (*SourceMind-RAG*) and deep-learning image captioning (*VisionScribe-AI*) to clinical ML predictors (*ClinNutri-AI*, *NeuroStage-ML*, *CardioPulse-Predict*), NLP resume analytics (*ResumeIQ-NLP*), and Java enterprise systems (*CampusCore-Java*). My core stack spans **Python**, **React**, **Node.js / Express**, **Java**, **C++**, **Scikit-learn**, **Pandas**, **MongoDB**, **MySQL**, **Qdrant**, and **Neo4j**.\n\nDuring my 40-credit Industrial Training at **Bharat Heavy Electricals Limited (BHEL), IVP Goindwal**, I earned an **O (Outstanding, 10.00 SGPA)** grade and formal commendation for developing an automated employee attendance system that reduced manual errors by over 90%.\n\nBeyond engineering, I am an active **public speaker and leader**—having delivered invited talks at **NIT Jalandhar**, **IIT Ropar**, **PCTE Ludhiana**, **GNDEC Ludhiana**, and **LM Thapar School of Management**, and served four years as **Stage Secretary** for the Air Force Association, Amritsar Chapter."
+        "full": "Hi, I'm **Noble Singh**, a Computer Engineering graduate from **Guru Nanak Dev University (GNDU), Amritsar** (CGPA **9.20 / 10.00**, **Third Rank in University**).\n\nI build across **AI/ML, NLP, and Full-Stack Web Engineering**—from hybrid RAG workspaces (*SourceMind-RAG*) and clinical ML predictors (*ClinNutri-AI*) to 30-day stock forecasting (*StockPulse-Prophet*), NLP resume analytics (*ResumeIQ-NLP*), self-hosted digital library systems (*PageVault-Library*), Java enterprise systems (*CampusCore-Java*), and responsive storefronts (*ShopCraft-Storefront*). My core stack spans **Python**, **React**, **Angular**, **TypeScript**, **Node.js / Express**, **Flask**, **Java**, **Spring Boot**, **C++**, **Scikit-learn**, **Prophet**, **Pandas**, **MongoDB**, **MySQL**, **MariaDB**, **Qdrant**, **Neo4j**, and **Docker**.\n\nDuring my 40-credit Industrial Training at **Bharat Heavy Electricals Limited (BHEL), IVP Goindwal**, I earned an **O (Outstanding, 10.00 SGPA)** grade and formal commendation for developing an automated employee attendance system that reduced manual errors by over 90%.\n\nBeyond engineering, I am an active **public speaker and leader**—having delivered invited talks at **NIT Jalandhar**, **IIT Ropar**, **PCTE Ludhiana**, **GNDEC Ludhiana**, and **LM Thapar School of Management**, and served four years as **Stage Secretary** for the Air Force Association, Amritsar Chapter."
     },
     "manifesto": [
         "ENGINEERED PRECISION",
@@ -50,19 +50,19 @@
         },
         {
             "id": "3",
-            "title": "VisionScribe-AI",
-            "category": "Deep Learning & Full-Stack",
+            "title": "PageVault-Library",
+            "category": "Full-Stack Digital Library",
             "year": "2026",
-            "description": "A full-stack deep learning web application that generates natural-language captions for uploaded images, featuring a React frontend, Node.js/Express JWT authentication backend, MongoDB persistence, and a Python ML inference server.",
-            "image": "/projects/visionscribe-ai.jpg",
-            "repo": "https://github.com/NobleSingh/VisionScribe-AI",
+            "description": "A self-hosted digital book library, browser-based PDF/EPUB/comic reader, and metadata manager featuring smart shelves, automatic book metadata enrichment, OPDS/Kobo sync, and multi-user access.",
+            "image": "/projects/pagevault-library.jpg",
+            "repo": "https://github.com/NobleSingh/PageVault-Library",
             "stack": [
-                "React",
-                "Node.js",
-                "Express.js",
-                "MongoDB",
-                "Python",
-                "JWT"
+                "Java",
+                "Spring Boot",
+                "Angular",
+                "TypeScript",
+                "MariaDB",
+                "Docker"
             ]
         },
         {
@@ -84,36 +84,33 @@
         },
         {
             "id": "5",
-            "title": "NeuroStage-ML",
-            "category": "Medical AI / ML",
+            "title": "StockPulse-Prophet",
+            "category": "Time-Series Forecasting",
             "year": "2025",
-            "description": "A neuroimaging and clinical machine learning pipeline that classifies Cognitive Normal, Alzheimer Disease, and Late Mild Cognitive Impairment patients by merging multi-sheet clinical, cognitive, ApoE4, and 361 brain structure features with a Random Forest classifier.",
-            "image": "/projects/alzheimer-detection.jpg",
-            "repo": "https://github.com/NobleSingh/NeuroStage-ML",
+            "description": "A real-time stock price forecasting web application built with Python, Flask, and Facebook Prophet time-series modeling to generate 30-day price projections and validation charts for major equities.",
+            "image": "/projects/stockpulse-prophet.jpg",
+            "repo": "https://github.com/NobleSingh/StockPulse-Prophet",
             "stack": [
                 "Python",
-                "Scikit-learn",
-                "Random Forest",
+                "Facebook Prophet",
+                "Flask",
                 "Pandas",
                 "NumPy",
-                "Matplotlib"
+                "Bootstrap"
             ]
         },
         {
             "id": "6",
-            "title": "CardioPulse-Predict",
-            "category": "Healthcare Predictive ML",
+            "title": "ShopCraft-Storefront",
+            "category": "Responsive E-Commerce UI",
             "year": "2025",
-            "description": "A supervised machine learning model predicting heart failure mortality risk from clinical patient biomarkers using Logistic Regression, achieving 84% test accuracy with full confusion matrix and classification evaluation.",
-            "image": "/projects/cardiopulse-predict.jpg",
-            "repo": "https://github.com/NobleSingh/CardioPulse-Predict",
+            "description": "A responsive multi-page e-commerce storefront web application featuring product catalogs, detailed views, user registration, an interactive JavaScript shopping cart, and checkout flows.",
+            "image": "/projects/shopcraft-storefront.jpg",
+            "repo": "https://github.com/NobleSingh/ShopCraft-Storefront",
             "stack": [
-                "Python",
-                "Scikit-learn",
-                "Pandas",
-                "NumPy",
-                "Seaborn",
-                "Matplotlib"
+                "HTML5",
+                "CSS3",
+                "JavaScript"
             ]
         },
         {
@@ -168,7 +165,7 @@
         {
             "id": "04",
             "year": "2025",
-            "description": "Expanded into Data Science, NLP, and Medical AI—building ResumeIQ-NLP, NeuroStage-ML, and CardioPulse-Predict—and spoke as an Invited Speaker at NIT Jalandhar on bridging the campus-to-corporate skills gap.",
+            "description": "Expanded into Data Science, NLP, and Time-Series Forecasting—building ResumeIQ-NLP, StockPulse-Prophet, and ShopCraft-Storefront—and spoke as an Invited Speaker at NIT Jalandhar on bridging the campus-to-corporate skills gap.",
             "stack": [
                 "Python",
                 "Pandas",
@@ -179,7 +176,7 @@
         {
             "id": "05",
             "year": "2026",
-            "description": "Completed B.Tech. Computer Engineering (9.20 CGPA, 3rd University Rank), earned 10.00 SGPA (O Grade) during Industrial Training at BHEL, built ClinNutri-AI, SourceMind-RAG, and VisionScribe-AI, and delivered invited talks at IIT Ropar, PCTE, GNDEC, and LM Thapar.",
+            "description": "Completed B.Tech. Computer Engineering (9.20 CGPA, 3rd University Rank), earned 10.00 SGPA (O Grade) during Industrial Training at BHEL, built ClinNutri-AI, SourceMind-RAG, and PageVault-Library, and delivered invited talks at IIT Ropar, PCTE, GNDEC, and LM Thapar.",
             "stack": [
                 "React",
                 "Node.js",

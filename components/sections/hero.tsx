@@ -134,7 +134,7 @@ export default function Hero() {
                 }}
                 books={BOOKS}
                 bookCard={{
-                    href: "#bookshelf",
+                    href: "#philosophy",
                     open: "Open",
                     close: "Close and show next book",
                     folio: "01",

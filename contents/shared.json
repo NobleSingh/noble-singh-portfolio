@@ -46,6 +46,18 @@
             {
                 "name": "Streamlit",
                 "icon": "/stack/streamlit.svg"
+            },
+            {
+                "name": "Angular",
+                "icon": "/stack/angular.svg"
+            },
+            {
+                "name": "TypeScript",
+                "icon": "/stack/typescript.svg"
+            },
+            {
+                "name": "Bootstrap",
+                "icon": "/stack/bootstrap.svg"
             }
         ],
         "backend": [
@@ -92,6 +104,18 @@
             {
                 "name": "NumPy",
                 "icon": "/stack/numpy.svg"
+            },
+            {
+                "name": "Flask",
+                "icon": "/stack/flask.svg"
+            },
+            {
+                "name": "Spring Boot",
+                "icon": "/stack/springboot.svg"
+            },
+            {
+                "name": "Prophet",
+                "icon": "/stack/prophet.svg"
             }
         ],
         "database": [
@@ -120,6 +144,10 @@
             {
                 "name": "Power BI",
                 "icon": "/stack/powerbi.svg"
+            },
+            {
+                "name": "MariaDB",
+                "icon": "/stack/mariadb.svg"
             }
         ],
         "tools": [
@@ -138,6 +166,10 @@
             {
                 "name": "VS Code",
                 "icon": "/stack/vscode.svg"
+            },
+            {
+                "name": "Docker",
+                "icon": "/stack/docker.svg"
             }
         ]
     }
